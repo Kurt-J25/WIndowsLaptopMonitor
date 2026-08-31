@@ -1,0 +1,11 @@
+=== Windows Laptop Report ===
+
+Date: 2026-08-30 14:58:49
+Hostname: DESKTOP-RR4K1OT
+Username: KURT
+
+CPU Usage: 1%
+Memory Usage: 70%
+Disk Usage: 82%
+
+=== End of Report ===
